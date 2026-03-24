@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <div class="logo-row">
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2L3 7V12C3 16.55 6.84 20.74 12 22C17.16 20.74 21 16.55 21 12V7L12 2Z"
+            fill="rgba(91,95,214,.15)" stroke="#5B5FD6" stroke-width="1.6" stroke-linejoin="round"/>
+          <path d="M9 12L11 14L15 10" stroke="#5B5FD6" stroke-width="1.7"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="title">picoCTF</span>
+      </div>
+      <span class="badge">Dark Mode</span>
+    </div>
+
+    <!-- TOGGLE ROW -->
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <span class="toggle-label" id="toggle-label">Dark Mode</span>
+        <span class="toggle-status" id="toggle-status">Enabled</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="dark-toggle" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="subtitle">Choose your theme</div>
+
+    <!-- THEME BUTTONS -->
+    <div class="themes" id="themes-section">
+
+      <button class="theme-btn active" data-theme="dark">
+        <div class="btn-inner">
+          <div class="swatch-group">
+            <span class="swatch" style="background:#000000"></span>
+            <span class="swatch" style="background:#5B5FD6"></span>
+            <span class="swatch" style="background:#2D9E75"></span>
+            <span class="swatch" style="background:#E05A6E"></span>
+          </div>
+          <div class="btn-text">
+            <span class="btn-name">Midnight</span>
+            <span class="btn-desc">Jet black · exact picoCTF colors</span>
+            <div class="btn-tags">
+              <span class="tag te">Easy</span>
+              <span class="tag tm">Medium</span>
+              <span class="tag th">Hard</span>
+              <span class="tag ts">Solved</span>
+            </div>
+          </div>
+        </div>
+        <span class="check-icon">✓</span>
+      </button>
+
+      <button class="theme-btn" data-theme="crimson">
+        <div class="btn-inner">
+          <div class="swatch-group">
+            <span class="swatch" style="background:#1a1a1f"></span>
+            <span class="swatch" style="background:#dc2626"></span>
+            <span class="swatch" style="background:#f97316"></span>
+            <span class="swatch" style="background:#a855f7"></span>
+          </div>
+          <div class="btn-text">
+            <span class="btn-name">Crimson</span>
+            <span class="btn-desc">Dark charcoal · red accents</span>
+            <div class="btn-tags">
+              <span class="tag ce">Easy</span>
+              <span class="tag cm">Medium</span>
+              <span class="tag ch">Hard</span>
+              <span class="tag cso">Solved</span>
+            </div>
+          </div>
+        </div>
+        <span class="check-icon">✓</span>
+      </button>
+
+      <button class="theme-btn" data-theme="ash">
+        <div class="btn-inner">
+          <div class="swatch-group">
+            <span class="swatch" style="background:#2d2d35"></span>
+            <span class="swatch" style="background:#60a5fa"></span>
+            <span class="swatch" style="background:#34d399"></span>
+            <span class="swatch" style="background:#fbbf24"></span>
+          </div>
+          <div class="btn-text">
+            <span class="btn-name">Ash</span>
+            <span class="btn-desc">Soft grey · cool muted palette</span>
+            <div class="btn-tags">
+              <span class="tag ae">Easy</span>
+              <span class="tag am">Medium</span>
+              <span class="tag ah">Hard</span>
+              <span class="tag aso">Solved</span>
+            </div>
+          </div>
+        </div>
+        <span class="check-icon">✓</span>
+      </button>
+
+    </div>
+
+    <div class="footer">
+      <div class="footer-left">
+        <div class="status-dot" id="status-dot"></div>
+        <span class="status-text" id="status-text">Active on picoCTF</span>
+      </div>
+      <span class="version">v2.0</span>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

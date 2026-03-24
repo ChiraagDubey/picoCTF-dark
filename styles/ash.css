@@ -1,0 +1,517 @@
+/* ============================================================
+   picoCTF Dark Mode — ASH (Refined)
+   Soft grey-black base. Cool blue accent.
+   Difficulty tags remapped: Easy→teal, Medium→amber, Hard→blue, Solved→sky.
+   ============================================================ */
+
+   :root {
+    --bg-page:    #1c1c22;
+    --bg-card:    #242429;
+    --bg-input:   #2a2a31;
+    --bg-hover:   #2f2f38;
+    --border:     #35353f;
+    --text-main:  #eef2f8;   /* lighter than #dde1e8 */
+    --text-muted: #a8a8b8;   /* from #848490 */
+    --text-faint: #6e6e7c;   /* from #4a4a55 */
+    --accent:     #60a5fa;
+    --nav-bg:     #17171c;
+  }
+
+  /* ── PAGE & BODY ── */
+  body, html {
+    background-color: var(--bg-page) !important;
+    color: var(--text-main) !important;
+  }
+  
+  /* ── TOP NAV ── */
+  nav,
+  header,
+  .navbar,
+  [class*="navbar"],
+  [class*="nav-bar"],
+  [class*="top-nav"] {
+    background-color: var(--nav-bg) !important;
+    border-bottom: 1px solid var(--border) !important;
+  }
+  
+  /* ── PICOGYM SUB-NAV — shift to muted slate blue ── */
+  [class*="picoGym"],
+  [class*="pico-gym"],
+  [class*="gym-nav"],
+  .sub-nav,
+  [class*="subNav"],
+  [class*="sub_nav"] {
+    background-color: #2a3a5c !important;
+    color: #ffffff !important;
+  }
+  
+  /* ── CARDS & PANELS (with subtle shadow) ── */
+  .card,
+  [class*="card"],
+  [class*="Card"],
+  .panel,
+  [class*="panel"],
+  [class*="Panel"],
+  .modal-content,
+  [class*="modal"],
+  [class*="Modal"],
+  [class*="challenge"],
+  [class*="Challenge"],
+  [class*="container"],
+  [class*="wrapper"],
+  [class*="grid"],
+  [class*="list"],
+  main,
+  section,
+  article,
+  aside {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+    color: var(--text-main) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+  }
+  
+  /* ── SIDEBAR / FILTER PANEL ── */
+  [class*="sidebar"],
+  [class*="Sidebar"],
+  [class*="filter"],
+  [class*="Filter"],
+  [class*="filters"],
+  [class*="Filters"] {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── INPUTS, SELECTS, TEXTAREAS ── */
+  input,
+  select,
+  textarea,
+  [class*="input"],
+  [class*="Input"],
+  [class*="search"],
+  [class*="Search"],
+  [class*="search-box"],
+  [class*="searchbar"] {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--text-faint) !important;
+  }
+  
+  /* ── LINKS ── */
+  a {
+    color: #93c5fd !important;
+  }
+  a:hover {
+    color: #bfdbfe !important;
+  }
+  
+  /* ── TEXT ── */
+  p, span, label, li, td, th, h1, h2, h3, h4, h5, h6,
+  div:not([class*="badge"]):not([class*="difficulty"]) {
+    color: inherit !important;
+  }
+  
+  /* muted meta text */
+  [class*="muted"],
+  [class*="secondary"],
+  [class*="solve"],
+  [class*="count"],
+  [class*="solves"],
+  [class*="stats"] {
+    color: var(--text-muted) !important;
+  }
+  
+  /* ── BUTTONS ── */
+  button,
+  [class*="btn"],
+  [class*="Btn"],
+  [class*="button"],
+  [class*="Button"] {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* primary / submit button — cool blue */
+  [class*="btn-primary"],
+  [class*="btnPrimary"],
+  [class*="submit"],
+  [class*="Submit"],
+  [type="submit"] {
+    background-color: var(--accent) !important;
+    color: #000000 !important;
+    border-color: var(--accent) !important;
+  }
+  
+  /* ── PAGINATION (CONSOLIDATED) ── */
+  .pagination {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  .page-item {
+    background-color: transparent !important;
+  }
+  .page-link {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  .page-link:hover {
+    background-color: var(--bg-hover) !important;
+    color: var(--text-main) !important;
+  }
+  /* Active page: solid blue background with black text */
+  .page-item.active .page-link {
+    background-color: var(--accent) !important;
+    color: #000000 !important;
+    border-color: var(--accent) !important;
+    font-weight: 600 !important;
+  }
+  
+  /* ── DIFFICULTY BADGES — remap to cool ash palette ── */
+  
+  /* Easy → teal */
+  [class*="badge"][class*="easy"],
+  [class*="badge"][class*="Easy"],
+  [class*="difficulty"][class*="easy"],
+  [class*="difficulty"][class*="Easy"],
+  [class*="tag"][class*="easy"],
+  [class*="tag"][class*="Easy"] {
+    background-color: rgba(52,211,153,0.15) !important;
+    color: #34d399 !important;
+    border-color: rgba(52,211,153,0.35) !important;
+  }
+  
+  /* Medium → amber */
+  [class*="badge"][class*="medium"],
+  [class*="badge"][class*="Medium"],
+  [class*="difficulty"][class*="medium"],
+  [class*="difficulty"][class*="Medium"],
+  [class*="tag"][class*="medium"],
+  [class*="tag"][class*="Medium"] {
+    background-color: rgba(251,191,36,0.15) !important;
+    color: #fbbf24 !important;
+    border-color: rgba(251,191,36,0.35) !important;
+  }
+  
+  /* Hard → blue */
+  [class*="badge"][class*="hard"],
+  [class*="badge"][class*="Hard"],
+  [class*="difficulty"][class*="hard"],
+  [class*="difficulty"][class*="Hard"],
+  [class*="tag"][class*="hard"],
+  [class*="tag"][class*="Hard"] {
+    background-color: rgba(96,165,250,0.15) !important;
+    color: #60a5fa !important;
+    border-color: rgba(96,165,250,0.35) !important;
+  }
+  
+  /* Solved / completed → sky */
+  [class*="badge"][class*="solved"],
+  [class*="badge"][class*="Solved"],
+  [class*="solved"],
+  [class*="Solved"],
+  [class*="completed"],
+  [class*="Completed"] {
+    background-color: rgba(96,165,250,0.2) !important;
+    color: #93c5fd !important;
+    border-color: rgba(96,165,250,0.4) !important;
+  }
+  
+  /* keep other misc badges visible */
+  [class*="badge"],
+  [class*="Badge"],
+  [class*="pill"],
+  [class*="Pill"],
+  [class*="chip"],
+  [class*="Chip"] {
+    opacity: 1 !important;
+    filter: none !important;
+  }
+  
+  /* ── CHECKBOXES ── */
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--accent) !important;
+  }
+  
+  /* ── DROPDOWNS / MENUS ── */
+  [class*="dropdown"],
+  [class*="Dropdown"],
+  [class*="menu"],
+  [class*="Menu"],
+  [role="menu"],
+  [role="listbox"],
+  [class*="listbox"] {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+    color: var(--text-main) !important;
+  }
+  
+  /* ── TABLES ── */
+  table {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+  }
+  thead, th {
+    background-color: var(--bg-input) !important;
+    color: var(--text-muted) !important;
+    border-color: var(--border) !important;
+  }
+  td {
+    border-color: var(--border) !important;
+  }
+  tr:hover {
+    background-color: var(--bg-hover) !important;
+  }
+  
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg-page); }
+  ::-webkit-scrollbar-thumb { background: #35353f; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #4a4a55; }
+  
+  /* ── FOOTER ── */
+  footer,
+  [class*="footer"],
+  [class*="Footer"] {
+    background-color: var(--nav-bg) !important;
+    border-top: 1px solid var(--border) !important;
+    color: var(--text-muted) !important;
+  }
+  
+  /* ── PROGRESS / TRACKER ── */
+  [class*="progress"],
+  [class*="Progress"],
+  [class*="tracker"],
+  [class*="Tracker"] {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── ADDITIONAL LAYOUT COVERAGE ── */
+  .challenge-list,
+  .challenge-grid,
+  .challenge-card,
+  .filter-group,
+  .filter-options,
+  .sidebar-nav,
+  .main-content,
+  .content-wrapper,
+  .page-content {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+    color: var(--text-main) !important;
+  }
+  
+  /* ── INLINE STYLES OVERRIDE ── */
+  div[style*="background"],
+  section[style*="background"],
+  article[style*="background"] {
+    background-color: var(--bg-card) !important;
+    background-image: none !important;
+  }
+  
+  /* ── MODALS ── */
+  .modal,
+  .modal-dialog,
+  .modal-content {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── DROPDOWN ITEMS ── */
+  .dropdown-item,
+  [class*="dropdown-item"] {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+  }
+  .dropdown-item:hover,
+  [class*="dropdown-item"]:hover {
+    background-color: var(--bg-hover) !important;
+  }
+  
+  /* ── CODE / PRE ── */
+  code,
+  pre {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── ALERTS ── */
+  .alert,
+  [class*="alert"],
+  [class*="notification"] {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── STATS / PROGRESS SECTION ── */
+  [class*="stats"],
+  [class*="Stats"],
+  [class*="progress-stats"],
+  [class*="progressStats"],
+  [class*="challenges-solved"],
+  [class*="challengesSolved"],
+  .stat-card,
+  .stat-box,
+  .progress-card {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── CHALLENGE DETAIL PAGE ── */
+  .challenge-detail,
+  .challenge-container,
+  .challenge-view,
+  [class*="challenge-detail"],
+  [class*="challengeDetail"],
+  [class*="challenge-container"] {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+  }
+  .challenge-description,
+  [class*="challenge-description"],
+  [class*="challengeDescription"],
+  .description,
+  .problem-statement {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  .challenge-hints,
+  [class*="challenge-hints"],
+  [class*="challengeHints"],
+  .hints,
+  .hint-list {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  .submit-flag,
+  [class*="submit-flag"],
+  [class*="submitFlag"],
+  .flag-submit,
+  .flag-input {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    border-color: var(--border) !important;
+  }
+  .challenge-author,
+  .challenge-meta,
+  [class*="author"],
+  [class*="meta"] {
+    color: var(--text-muted) !important;
+  }
+  .debug-info,
+  [class*="debug"] {
+    color: var(--text-faint) !important;
+    font-size: 0.8em;
+  }
+  .card-body,
+  .card-content,
+  .card-inner,
+  .content-panel,
+  .info-panel {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── RATING ── */
+  .rating {
+    background-color: var(--bg-input) !important;
+    color: var(--text-main) !important;
+    padding: 0.25rem 0.5rem !important;
+    border-radius: 4px !important;
+  }
+  
+  /* ── FEEDBACK GROUP ── */
+  #feedback-restricted,
+  .ratings-group,
+  .btn-group[style*="cursor: not-allowed"] {
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+  }
+  #feedback-restricted svg,
+  .ratings-group svg {
+    filter: invert(1) !important;
+  }
+  #feedback-restricted svg path,
+  .ratings-group svg path {
+    fill: var(--text-main) !important;
+  }
+  
+  /* ── DIFFICULTY BADGES (containers) ── */
+  .difficulty-1,
+  [class*="difficulty-"] {
+    background-color: unset !important;
+    color: inherit !important;
+  }
+  .card-stats,
+  .stats-box,
+  .progress-stats,
+  [class*="challenges-solved"] {
+    background-color: var(--bg-card) !important;
+    border-color: var(--border) !important;
+  }
+  
+  /* ── SVG FIXES ── */
+  svg[color="black"],
+  svg[fill="black"],
+  svg path[fill="black"] {
+    filter: invert(1) !important;
+  }
+  svg[fill="currentColor"],
+  svg path[fill="currentColor"] {
+    fill: currentColor !important;
+  }
+  button svg,
+  a svg {
+    filter: invert(1) !important;
+  }
+  
+  /* Fix cross (close) icon – ensure it's visible */
+  svg[class*="fa-times"],
+  svg[class*="fa-xmark"],
+  svg[data-icon="times"],
+  svg[data-icon="xmark"],
+  svg path[d^="M342.6 150.6c12.5-12.5"] {
+    filter: invert(1) !important;
+  }
+  /* Ensure all table cells have bright text */
+/* Force all table text and centered text to be white */
+td, th,
+td.text-center, th.text-center,
+td.text-right, th.text-right,
+td.text-left, th.text-left,
+[class*="text-center"], 
+[class*="text-right"],
+[class*="text-left"] {
+  color: #ffffff !important;
+}
+
+/* === FORCE ALL TEXT INSIDE .WHITE-CONTENT TO BE BRIGHT === */
+.white-content,
+.white-content *,
+.white-content .table > tbody > tr > td,
+.white-content td,
+.white-content th,
+.white-content .text-center,
+.white-content [class*="text-"] {
+  color: var(--text-main) !important;
+  background-color: var(--bg-card) !important;
+}
+
+/* Specifically target the classroom message */
+td[colspan="3"].text-center,
+.white-content td[colspan="3"].text-center {
+  color: var(--text-main) !important;
+}
